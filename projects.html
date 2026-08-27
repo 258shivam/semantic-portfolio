@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects created by Your Name, including accessible HTML5 and responsive web projects.">
+  <meta name="author" content="Shivam">
+  <meta name="theme-color" content="#0f172a">
+  <title>Projects | Your Name</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Shivam home">YN</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">My work</p>
+        <h1 id="page-title">Projects</h1>
+        <p>A small collection of practice projects showing structure, accessibility and responsive design.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="card-grid">
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">01</div>
+            <span class="tag">HTML5</span>
+            <h3>Semantic Portfolio</h3>
+            <p>Multi-page personal portfolio using header, nav, main, section, article and footer elements.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">02</div>
+            <span class="tag">Accessibility</span>
+            <h3>Accessible Contact Form</h3>
+            <p>A keyboard-friendly form with visible labels, required fields, helpful instructions and accessible status messaging.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li><li>ARIA</li><li>JS</li>
+            </ul>
+          </article>
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">03</div>
+            <span class="tag">Responsive Design</span>
+            <h3>Student Landing Page</h3>
+            <p>A responsive landing page that adapts from a single-column mobile layout to a multi-column desktop layout.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li><li>CSS Grid</li><li>Flexbox</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Your Name.</p>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
